@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-11-28T06:01:34.749079
-# Total Domains: 267377
+# Generated: 2026-11-29T05:20:04.365118
+# Total Domains: 267378
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -4613,6 +4613,7 @@
 912.lazulya.com
 91284.eu.cc
 913919.eu.cc
+914trk.com
 91749.eu.cc
 917d078238.com
 918000.xyz
