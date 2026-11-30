@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-11-29T05:20:04.365118
-# Total Domains: 267378
+# Generated: 2026-11-30T05:54:06.700230
+# Total Domains: 267379
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -19056,6 +19056,7 @@ analytics.creem.com
 analytics.crewly.pl
 analytics.crissilvacorretora.com.br
 analytics.crowneplaza.com
+analytics.csasecurityapp.com
 analytics.cycleworld.com
 analytics.cyrillus.be
 analytics.cyrillus.ch
