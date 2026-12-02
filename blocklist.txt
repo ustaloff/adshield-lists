@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-12-01T13:58:31.966530
-# Total Domains: 266305
+# Generated: 2026-12-02T19:52:40.730466
+# Total Domains: 266311
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -15641,6 +15641,7 @@ agshqfnv.beocca.com
 agstracker.com
 agt.distinctrobin.com
 agt.net
+agt.p.360.cn
 agtcmuohbt.in
 agtdk.loaf.com
 agtdrohiboc.com
@@ -15666,6 +15667,7 @@ ah-v1.presage.io
 ah.pricegrabber.com
 aha.aalborg-hotel-apartments.dk
 aha.ihosairaala.fi
+ahacdn.me
 ahachi.dietnavi.com
 ahachi.dreamdenki.jp
 ahaclub.ru
@@ -80497,6 +80499,7 @@ grallichalvas.com
 gralqithd.com
 gralvio.com
 gramcaptain.com
+grammarbaby.com
 granbbkzs3.com
 grand-prix.cityads.com
 grandcapital.net
@@ -140211,6 +140214,7 @@ othqkyclkuxrr.space
 othvwz.thelittlegreenbag.be
 othys.shop
 otices.com
+otidapi.com
 otieu.com
 otifuywlqywpf.online
 otik.de
@@ -169005,6 +169009,7 @@ seshat.speenwinkel.be
 seshat.speenwinkel.nl
 sesi.eyewish.com
 sesktomr.furniturebox.co.uk
+session-replay.browser-intake-datadoghq.com
 session.bugsnag.kindle.amazon.dev
 session.mediacharge.com
 session.timecommerce.net
@@ -219954,6 +219959,7 @@ unifiedbidding.ad.smaato.net
 unifini.de
 unifomushop.com
 uniforminjury.shop
+unifybots.com
 unifywithstatistics.net
 unigetui.com
 unigetuisoftware.com
