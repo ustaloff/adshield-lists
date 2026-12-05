@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-12-04T12:43:21.145840
-# Total Domains: 266304
+# Generated: 2026-12-05T05:48:54.203109
+# Total Domains: 266306
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -327,6 +327,7 @@
 0yu3bxtqv.com
 0zo9nqijr.com
 1-0-001.s3.eu-north-1.amazonaws.com
+1-1ads.com
 1-2fly-befragung.de
 1-bmo-client-login.com
 1-cl0ud.com
@@ -40924,6 +40925,7 @@ clickco.net
 clickdaly.com
 clickdensity.com
 clickdescentchristmas.com
+clickedyclick.com
 clickening.com
 clicker.chiaki.vn
 clickersdigest.com
