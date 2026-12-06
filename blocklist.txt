@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-12-05T05:48:54.203109
-# Total Domains: 266306
+# Generated: 2026-12-06T05:33:58.532192
+# Total Domains: 266307
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -160513,6 +160513,7 @@ s.nuismak.com
 s.octopussian.com
 s.ofertren.com
 s.officialnanosparkle.com
+s.onlinharshmadia.com
 s.opensend.com
 s.opti-digital.com
 s.optnx.com
