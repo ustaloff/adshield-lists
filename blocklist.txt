@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-12-06T05:33:58.532192
-# Total Domains: 266307
+# Generated: 2026-12-07T05:55:54.694553
+# Total Domains: 266308
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -5252,6 +5252,7 @@ a.frezeporn.site
 a.fucker.com
 a.fwsso.com
 a.fxnetworks.com
+a.gdfsnt.com
 a.gemen.site
 a.getcopyskills.com
 a.getflowbox.com
