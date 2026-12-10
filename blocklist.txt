@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-12-09T09:19:06.394665
-# Total Domains: 273379
+# Generated: 2026-12-10T12:44:02.325311
+# Total Domains: 273381
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -71725,6 +71725,7 @@ fastenfather.com
 fasterfiles.net
 fasterfineart.com
 fasterjson.com
+fastertrain.com
 fastestabamp.cfd
 fastfixing.tech
 fastfuturetechdev.buzz
@@ -109418,6 +109419,7 @@ lightbrights1.xyz
 lightbrights2.xyz
 lightbulldozer.com
 lightcloud.pl
+lighteatery.com
 lightenafterthought.com
 lightenslush.com
 lighterdrowngrammar.com
