@@ -1,6 +1,6 @@
 # AdShield Blocklist
-# Generated: 2026-12-10T12:44:02.325311
-# Total Domains: 273381
+# Generated: 2026-12-11T13:25:31.016375
+# Total Domains: 273383
 
 0.0.0.0
 0.0.0.0.creative.hpyrdr.com
@@ -19608,6 +19608,7 @@ analytics.ext.go-tellm.com
 analytics.fabricators.ltd
 analytics.faceitanalytics.com
 analytics.faceless-reels.io
+analytics.falais.com
 analytics.fam.ir
 analytics.familywoodfloors.com
 analytics.fandmstatebank.com
@@ -130417,6 +130418,7 @@ moonshine.nieucabinetdoors.com
 moonsshardy.cyou
 moontrkr.com
 moontuftboy.com
+moonwager.com
 moonyexcessburo.cfd
 mooragemisos.cyou
 mooragewartlet.shop
