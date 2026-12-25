@@ -1,5 +1,5 @@
 # AdShield Blocklist
-# Generated: 2026-12-24T04:42:23.235635
+# Generated: 2026-12-25T04:25:07.698998
 # Total Domains: 295193
 
 0.0.0.0
